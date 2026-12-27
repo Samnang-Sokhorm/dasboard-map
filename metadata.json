@@ -1,0 +1,6 @@
+{
+  "name": "Promenade — Walkable City Tour Assistant",
+  "description": "Plan walkable half-day city tours powered by real-time Google Maps data, sequencing nearby landmarks, cafes, and viewpoints to fit your available time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

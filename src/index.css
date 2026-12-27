@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Kantumruy Pro", "Noto Sans Khmer", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-khmer: "Kantumruy Pro", "Noto Sans Khmer", "Inter", sans-serif;
+  --font-zh: "Noto Sans SC", "Inter", sans-serif;
+
+  --color-navy: #134052;
+  --color-navy-dark: #0e3240;
+  --color-secondary-blue: #1e5668;
+  --color-accent-gold: #eab85e;
+  --color-accent-gold-soft: #fef6e6;
+  --color-brand-teal: #0d8a7e;
+  --color-brand-teal-dark: #0b6e65;
+  --color-brand-teal-soft: #eaf7f5;
+  --color-brand-amber: #eab85e;
+  --color-canvas: #f8fafb;
+  --color-surface: #ffffff;
+  --color-ink: #0f172a;
+  --color-ink-secondary: #64748b;
+  --color-border-std: #e6ebf0;
+
+  --color-cat-restaurant: #dc4444;
+  --color-cat-cafe: #946342;
+  --color-cat-ktv: #8753c5;
+  --color-cat-pub: #e68b2e;
+  --color-cat-club: #3277d5;
+  --color-cat-shop: #279b68;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafb;
+    color: #0f172a;
+    font-family: "Inter", "Kantumruy Pro", "Noto Sans Khmer", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Ensure Khmer diacritics and subscripts never clip */
+  html[lang="km"],
+  html[lang="km"] body {
+    font-family: "Kantumruy Pro", "Noto Sans Khmer", "Inter", sans-serif;
+    line-height: 1.6;
+  }
+
+  html[lang="km"] h1,
+  html[lang="km"] h2,
+  html[lang="km"] h3,
+  html[lang="km"] h4 {
+    line-height: 1.4;
+  }
+
+  html[lang="km"] button,
+  html[lang="km"] th,
+  html[lang="km"] td,
+  html[lang="km"] label,
+  html[lang="km"] select,
+  html[lang="km"] p,
+  html[lang="km"] input {
+    line-height: 1.6;
+  }
+
+  html[lang="zh"],
+  html[lang="zh"] body {
+    font-family: "Noto Sans SC", "Inter", sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Unified surface card system */
+.mp-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e6ebf0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Unified dark teal brand gradient */
+.apmp-teal-gradient {
+  background: linear-gradient(135deg, #0e7a72 0%, #134052 100%);
+}
+
+/* Hide scrollbars cleanly while keeping scroll functional */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle corporate scrollbars */
+.gov-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.gov-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.gov-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.gov-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
